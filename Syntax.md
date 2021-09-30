@@ -1,42 +1,41 @@
-# Syntax
-## General
-### Number Literals
+# General
+## Number Literals
 ```
 1 -40 650
 ```
 Integer numbers are getting pushed onto the stack.
-## Arithmetic
+# Arithmetic
 All operations are in postfix notation and they consume their operands (pop from stack)
-### Add
+## Add
 ```
 1 5 + print
 ```
 ```
 6
 ```
-### Subtract
+## Subtract
 ```
 5 1 - print
 ```
 ```
 4
 ```
-### Multiply
+## Multiply
 ```
 5 7 * print
 ```
 ```
 35
 ```
-### Modulo Devision
+## Modulo Devision
 ```
 7 3 mod print
 ```
 ```
 1
 ```
-## Boolean
-### Equals
+# Boolean
+## Equals
 ```
 3 1 == print
 ```
@@ -44,15 +43,15 @@ All operations are in postfix notation and they consume their operands (pop from
 0
 ```
 returns `0` for false and `1` for true.
-### Less Than
+## Less Than
 ```
 10 3 < print
 ```
 ```
 0
 ```
-## Stack Manipulation
-### Drop
+# Stack Manipulation
+## Drop
 ```
 10 11 drop print
 ```
@@ -60,7 +59,7 @@ returns `0` for false and `1` for true.
 10
 ```
 Pops from the stack and drops it.
-### Dup
+## Dup
 ```
 3 dup print print
 ```
@@ -68,7 +67,7 @@ Pops from the stack and drops it.
 3 3
 ```
 Dublicates top element of the stack.
-### Swap
+## Swap
 ```
 1 7 swap print print
 ```
@@ -76,7 +75,7 @@ Dublicates top element of the stack.
 7 1
 ```
 Swaps the top two elements of the stack.
-### Over
+## Over
 ```
 1 7 over print print print
 ```
@@ -86,8 +85,8 @@ Swaps the top two elements of the stack.
 Pushes and copies the second stack element to the stack.
 ## Output
 Use `print` two print the top element of the stack. `print` pops the element.
-## Conditional Logic
-### If-Statement
+# Conditional Logic
+## If-Statement
 ```
 10 10 == if
     1 print
@@ -98,7 +97,7 @@ end
 ```
 1
 ```
-### While Loop
+## While Loop
 ```
 1 while dup 4 < do
     dup print
@@ -110,13 +109,13 @@ end
 2
 1
 ```
-## Macro
+# Macro
 ```
 macro dupdup
 dup dup
 macro_end
 ```
-## Import Files
+# Import Files
 ```
 include std.jorth
 1 dupdup

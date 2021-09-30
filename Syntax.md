@@ -110,7 +110,12 @@ end
 2
 1
 ```
-
+## Macro
+```
+macro dupdup
+dup dup
+macro_end
+```
 ## Import Files
 ```
 include std.jorth

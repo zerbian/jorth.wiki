@@ -119,5 +119,5 @@ macro_end
 ## Import Files
 ```
 include std.jorth
-dupdup print print
+1 dupdup
 ```

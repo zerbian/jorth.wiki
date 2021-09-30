@@ -8,6 +8,6 @@ Check out the [Syntax](https://github.com/zerbian/jorth/wiki/Syntax)
 
 ## Getting Started
 Compile and Run the `Porth.java` class and provide the Jorth Program to run via the args:
-```
-java Porth examples/0-BasicOperation.jorth
+```bash
+$> java Porth examples/0-BasicOperation.jorth
 ```

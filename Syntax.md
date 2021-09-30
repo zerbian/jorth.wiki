@@ -9,28 +9,28 @@ Integer numbers are getting pushed onto the stack.
 All operations are in postfix notation and they consume their operands (pop from stack)
 ### Add
 ```
-1 5 +
+1 5 + print
 ```
 ```
 6
 ```
 ### Subtract
 ```
-5 1 -
+5 1 - print
 ```
 ```
 4
 ```
 ### Multiply
 ```
-5 7 *
+5 7 * print
 ```
 ```
 35
 ```
 ### Modulo Devision
 ```
-7 3 mod
+7 3 mod print
 ```
 ```
 1
@@ -38,7 +38,7 @@ All operations are in postfix notation and they consume their operands (pop from
 ## Boolean
 ### Equals
 ```
-3 1 ==
+3 1 == print
 ```
 ```
 0
@@ -46,7 +46,7 @@ All operations are in postfix notation and they consume their operands (pop from
 returns `0` for false and `1` for true.
 ### Less Than
 ```
-10 3 <
+10 3 < print
 ```
 ```
 0
@@ -54,7 +54,7 @@ returns `0` for false and `1` for true.
 ## Stack Manipulation
 ### Drop
 ```
-10 11 drop
+10 11 drop print
 ```
 ```
 10
@@ -62,7 +62,7 @@ returns `0` for false and `1` for true.
 Pops from the stack and drops it.
 ### Dup
 ```
-3 dup
+3 dup print print
 ```
 ```
 3 3
@@ -70,7 +70,7 @@ Pops from the stack and drops it.
 Dublicates top element of the stack.
 ### Swap
 ```
-1 7 swap
+1 7 swap print print
 ```
 ```
 7 1
@@ -78,7 +78,7 @@ Dublicates top element of the stack.
 Swaps the top two elements of the stack.
 ### Over
 ```
-1 7 over
+1 7 over print print print
 ```
 ```
 1 7 1
@@ -91,6 +91,8 @@ Use `print` two print the top element of the stack. `print` pops the element.
 ```
 10 10 == if
     1 print
+else
+    2 print
 end
 ```
 ```

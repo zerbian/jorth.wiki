@@ -98,9 +98,6 @@ end
 ```
 1
 ```
-
-`if` pops the first element of the stack and checks it if its a `0` or a `1` and either executes block inside `if` and `end` or skips to `end`.
-
 ### While Loop
 ```
 1 while dup 4 < do
